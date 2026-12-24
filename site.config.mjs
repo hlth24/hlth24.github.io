@@ -126,7 +126,7 @@ export const CATEGORIES = {
 // =============================================================
 // Google Analytics 4 + Consent Mode v2：ga4Id 留空 = 唔載入任何 GA4；填好後只喺 productionHost 上報。
 export const ANALYTICS = {
-  ga4Id: '', // 留空佔位；GSC / GA4 建好屬性後先填入，例如 'G-XXXXXXXXXX'
+  ga4Id: 'G-NZY7QDVHKR', // 留空佔位；GSC / GA4 建好屬性後先填入，例如 'G-XXXXXXXXXX'
   productionHost: 'hlth24.github.io',
   // 呢啲地區預設 denied（EEA + 英國 + 瑞士），其他地區預設 granted
   deniedRegions: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
