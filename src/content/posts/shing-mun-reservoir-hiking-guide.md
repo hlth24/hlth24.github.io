@@ -42,7 +42,7 @@ faq:
 | 路線 | 長度 | 需時 | 難度／特色 |
 | --- | --- | --- | --- |
 | **菠蘿壩自然教育徑** | 約0.8公里 | 約45分鐘至1小時 | 平坦易行，適合一家大細；起點喺遊客中心側 |
-| **白千層短線**（菠蘿壩→水畔白千層） | 單程約1至1.5公里（視乎路線） | 約20至30分鐘單程 | 緩坡柏油路，可原路折返；水浸白千層四季景色不同 |
+| **白千層短線**（菠蘿壩→水畔白千層） | 路線視乎選擇 | 約20至30分鐘單程 | 緩坡柏油路，可原路折返；水浸白千層四季景色不同 |
 | **城門畔塘徑**（環塘一圈） | **7.5公里** | 漁護署列明約**3.5小時**；Enjoy Leisure列「四小時或以內」 | 綜合難度**3星「費力」**；長度3星、時間3星、總攀升3星、路面狀況2星；遮蔽度「中」 |
 | **城門戰地遺跡徑** | 可作支線 | 約30分鐘 | 二次大戰醉酒灣防線遺跡，可喺畔塘徑中途加入 |
 
@@ -102,7 +102,7 @@ faq:
 
 ### 的士／自駕
 
-由荃灣搭的士到菠蘿壩，車程約10至15分鐘，車費約$60至$70（視乎交通同起錶）；假日人多，等車或者泊車都可能要時間。城門道沿途有停車位，但假日好快爆滿，建議搭公共交通。
+由荃灣搭的士到菠蘿壩，車程約10至15分鐘，車費按錶收費；假日人多，等車或者泊車都可能要時間。城門道沿途有停車位，但假日好快爆滿，建議搭公共交通。
 
 ## 城門水塘打卡位：白千層、主壩、蝴蝶園同享逸台
 
@@ -153,7 +153,7 @@ faq:
 - **衣著裝備**：著抓地力好嘅行山鞋或運動鞋、淺色長袖防曬衣物、帽、太陽眼鏡；帶防蚊液、防曬、雨具、急救包、電筒同尿袋。
 - **飲水同食物**：夏天每小時要補充水分；帶電解質飲品或鹽分小食。唔好只帶一樽水就行7.5公里。
 - **結伴同行**：唔好單獨行；同朋友講低路線同預計回程時間；手機電量要充足。
-- **唔好落水**：水塘係儲水設施，唔好游泳、嬉水或者釣魚（除非指定釣魚區）。
+- **唔好落水**：水塘係儲水設施，唔好游泳或嬉水。
 - **護林防火**：只喺指定燒烤場生火，山徑同郊野地點唔好吸煙或生火；自己垃圾自己帶走。
 - **昆蟲叮咬**：水塘多蚊同小黑蚊；如被蜂類叮咬後呼吸困難、面腫，要立即求醫。
 - **留意封路**：漁護署會不時維修山徑，出發前可查「郊野樂行」最新公告。
@@ -173,4 +173,4 @@ faq:
 
 城門水塘交通方便（荃灣兆和街搭82號小巴，HK$6.4），但環塘**城門畔塘徑7.5公里、3.5小時、3星「費力」**；新手或親子揀**菠蘿壩自然教育徑0.8公里**或白千層短線就啱啱好。必睇水畔白千層、主壩鐘形溢流口、蝴蝶園同享逸台；遇到猴子**唔好餵、唔好望、收好食物**，非法餵飼最高罰10萬元。出發前睇天氣、帶夠水，天黑前落山。
 
-**資料來源**：漁農自然護理署「郊野樂行」〈城門畔塘徑〉（https://www.hiking.gov.hk/trail/info/id/NlRMUDdJZmdSaTRPeDVGZXlMQ0VEZz09）；漁農自然護理署 Enjoy Leisure〈城門畔塘徑〉（https://enjoyleisure.afcd.gov.hk/zh-HK/activities/fisheries/shing-mun-reservoir-walk-90）；TrailWatch〈菠蘿壩自然教育徑〉（https://www.trailwatch.hk/zh-HK/plan-share/50887）；運輸署〈新界區專線小巴路線第82號〉（https://h2-app-rr.hkemobility.gov.hk/ris_page/get_gmb_detail.php?lang=TC&route_id=2005583）；運輸署交通通告〈調整新界專線小巴第81、82、81M及82M號線的車費〉（2025年9月5日，https://www.td.gov.hk/tc/traffic_notices/index_id_82617.html）；漁農自然護理署〈香港野生動物：猴子〉（https://www.afcd.gov.hk/tc_chi/conservation/con_fau/con_fau_nui/con_fau_nui_str/files/Hong_Kong_Wildlife_Monkeys_Updated.pdf）；漁農自然護理署〈香港物種：哺乳類〉（2025年10月24日，https://www.afcd.gov.hk/tc_chi/conservation/hkbiodiversity/speciesgroup/speciesgroup_mammals.html）；香港政府新聞公報〈漁護署加強巡查及執法行動打擊非法餵飼行為〉（2026年8月5日，https://www.info.gov.hk/gia/general/202608/05/P2026080500627p.htm）；香港旅遊發展局及親子行山資料（TOPick〈親子行山路線〉，2026年1月16日，https://topick.hket.com/article/4058926/）；〈城門水塘行山 白千層戰壕等12條路線合集〉（山全部都係山，2025年5月2日，https://www.hkallshan.com/shing-mun-reservoir-hiking-routes/）。數字如有修訂，一律以官方最新公布為準。
+**資料來源**：漁農自然護理署「郊野樂行」〈城門畔塘徑〉（https://www.hiking.gov.hk/trail/info/id/NlRMUDdJZmdSaTRPeDVGZXlMQ0VEZz09）；漁農自然護理署 Enjoy Leisure〈城門畔塘徑〉（https://enjoyleisure.afcd.gov.hk/zh-HK/activities/fisheries/shing-mun-reservoir-walk-90）；TrailWatch〈菠蘿壩自然教育徑〉（https://www.trailwatch.hk/zh-HK/plan-share/50887）；運輸署〈新界區專線小巴路線第82號〉（https://h2-app-rr.hkemobility.gov.hk/ris_page/get_gmb_detail.php?lang=TC&route_id=2005583）；運輸署交通通告〈調整新界專線小巴第81、82、81M及82M號線的車費〉（2025年9月5日，https://www.td.gov.hk/tc/traffic_notices/index_id_82617.html）；香港專線小巴〈新界82號小巴線〉（https://hkminibus.hk/route/nt-82）；漁農自然護理署〈香港野生動物：猴子〉（https://www.afcd.gov.hk/tc_chi/conservation/con_fau/con_fau_nui/con_fau_nui_str/files/Hong_Kong_Wildlife_Monkeys_Updated.pdf）；漁農自然護理署〈香港物種：哺乳類〉（2025年10月24日，https://www.afcd.gov.hk/tc_chi/conservation/hkbiodiversity/speciesgroup/speciesgroup_mammals.html）；香港政府新聞公報〈漁護署加強巡查及執法行動打擊非法餵飼行為〉（2026年8月5日，https://www.info.gov.hk/gia/general/202608/05/P2026080500627p.htm）；TOPick〈親子行山路線〉（2026年1月16日，https://topick.hket.com/article/4058926/）；GOtrip〈城門水塘行山路線附交通〉（https://www.gotrip.hk/%e9%a6%99%e6%b8%af%e9%83%8a%e9%81%8a/%e5%9f%8e%e9%96%80%e6%b0%b4%e5%a1%98%e8%a1%8c%e5%b1%b1-gt04-671387/）；〈城門水塘行山 白千層戰壕等12條路線合集〉（山全部都係山，2025年5月2日，https://www.hkallshan.com/shing-mun-reservoir-hiking-routes/）。數字如有修訂，一律以官方最新公布為準。

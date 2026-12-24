@@ -18,7 +18,7 @@ changelog:
     note: "首次發佈。"
 faq:
   - q: "燙傷可唔可以即刻搽凡士林？"
-    a: "唔可以。燙傷後應即刻用室溫流動水沖至少20分鐘（香港聖德肋撒醫院指引為20至30分鐘，衞生署家庭健康服務為約10分鐘；國際同英國NHS建議20分鐘），目的係帶走皮膚熱力。凡士林屬油性，即刻搽會封住熱力、阻礙散熱，可能令傷勢加深。沖完水後用保鮮紙或清潔敷料覆蓋，盡快求醫；唔好搽牙膏、豉油、牛油或藥膏，亦唔好冰敷或刺穿水泡。"
+    a: "唔可以。燙傷後應即刻用室溫流動水沖至少20分鐘（香港大學醫療系統建議至少10至20分鐘，衞生署家庭健康服務建議約10分鐘，英國NHS建議20分鐘；一般急救指引以20分鐘為準則），目的係帶走皮膚熱力。凡士林屬油性，即刻搽會封住熱力、阻礙散熱，可能令傷勢加深。沖完水後用保鮮紙或清潔敷料覆蓋，盡快求醫；唔好搽牙膏、豉油、牛油或藥膏，亦唔好冰敷或刺穿水泡。"
   - q: "凡士林可以用喺輕微割傷或擦傷嗎？"
     a: "可以。美國皮膚病學會（AAD）建議，對於已清潔嘅輕微割傷、擦傷同抓傷，薄搽凡士林可以保持傷口濕潤，防止結痂，並減低疤痕過大、過深或發癢嘅機會；每日用溫和肥皁同清水清潔傷口就夠，唔一定需要抗菌藥膏。但深層傷口、穿刺傷、動物咬傷、嚴重燒傷、感染或滲膿嘅傷口就唔好自行搽，應先睇醫生。"
   - q: "凡士林會唔會堵塞毛孔或者引致暗瘡？"
@@ -30,7 +30,7 @@ faq:
   - q: "凡士林會唔會過期或者變質？"
     a: "凡士林化學性質穩定，但開封後仍可能受細菌污染或混入雜質。應存放喺陰涼乾爽地方，蓋好蓋；如果出現異味、變色、水油分離或者用後皮膚紅腫痕癢，就唔好再用。用乾淨刮棒或泵裝取出，唔好用手指直接挖，以免將細菌帶入罐內。"
   - q: "凡士林同 aquaphor 有咩分別？"
-    a: "凡士林（Vaseline）主要成分係100%石油脂；Aquaphor等修復軟膏通常係石油脂加其他成分（例如凡士林、礦物油、羊毛脂醇、泛醇等）。如果你對羊毛脂敏感，就要留意成分；敏感肌膚想減少刺激，可揀無香料、成分簡單嘅純凡士林。"
+    a: "凡士林（Vaseline）主要成分係100%石油脂；Aquaphor等修復軟膏通常係石油脂加其他成分（例如礦物油、羊毛脂醇、泛醇等）。如果你對羊毛脂敏感，就要留意成分；敏感肌膚想減少刺激，可揀無香料、成分簡單嘅純凡士林。"
 ---
 
 冬天皮膚爆拆、嘴唇乾裂、小朋友尿布疹，好多香港家庭第一時間都係攞起一罐凡士林。佢價錢平、成分簡單、幾乎唔會過敏，皮膚科醫生都經常推薦——但**凡士林唔係萬用**，尤其燙傷急救、深層傷口、暗瘡皮膚同鼻腔使用都有禁忌。以下整合美國皮膚病學會（AAD）、英國國民保健署（NHS）、香港醫院燙傷指引同消委會資料，講清凡士林嘅用途、種類、副作用同正確用法。
@@ -75,9 +75,9 @@ faq:
 
 原因好簡單：凡士林油性重，喺燙傷初期搽會好似蓋住皮膚咁，阻礙熱力散發，可能令熱力繼續傷害深層組織，增加傷勢。香港有骨科護理學院院士喺報章撰文亦指出，豉油、牙膏同凡士林都唔可以用喺急性燙傷患處；凡士林嘅油性特質會阻礙皮膚降溫。
 
-**正確燙傷急救步驟（綜合香港聖德肋撒醫院2026年1月修訂指引、香港紅十字會同英國NHS）：**
+**正確燙傷急救步驟（綜合香港紅十字會、香港大學醫療系統、衞生署家庭健康服務同英國NHS）：**
 
-1. **即時降溫**：將傷處放喺室溫流動冷水下沖**至少20分鐘**（聖德肋撒醫院指引為20至30分鐘；英國NHS建議20分鐘，並盡量喺受傷後3小時內開始；衞生署家庭健康服務資料為約10分鐘，但一般急救指引建議20分鐘較穩妥）。唔好使用冰或冰水，以免造成冷凍傷。
+1. **即時降溫**：將傷處放喺室溫流動冷水下沖**至少20分鐘**（英國NHS建議20分鐘，並盡量喺受傷後3小時內開始；香港大學醫療系統建議至少10至20分鐘；衞生署家庭健康服務資料為約10分鐘；香港紅十字會就指沖洗至皮膚溫度回復正常）。唔好使用冰或冰水，以免造成冷凍傷。
 2. **移除附近衣物同飾物**：輕輕除下或剪開傷處附近嘅衣物、戒指、手錶、手鈪等；但唔好強行撕走黏住傷口嘅衣物。
 3. **保持體溫**：沖水時注意唔好令傷者過冷，特別係小朋友同長者。
 4. **覆蓋傷處**：沖完水後，用保鮮紙（一層鋪上，唔好纏住肢體）或潔淨無菌、唔黏傷口嘅敷料或清潔布覆蓋，減低感染同痛楚。
@@ -86,7 +86,7 @@ faq:
 
 **燙傷禁忌：**
 
-- 唔好搽凡士林、藥膏、牙膏、豉油、牛油、食油、蜜糖或者其他偏方（聖德肋撒醫院、香港紅十字會、香港大學醫療系統、NHS 均明確反對）。
+- 唔好搽凡士林、藥膏、牙膏、豉油、牛油、食油、蜜糖或者其他偏方（香港紅十字會、香港大學醫療系統、衞生署家庭健康服務同NHS均明確反對）。
 - 唔好冰敷。
 - 唔好刺穿水泡或撕走死皮，以免感染。
 - 唔好用棉花墊或者有黏性嘅膠布直接貼住傷口，因為會黏住皮膚。
@@ -189,4 +189,4 @@ NHS 指軟膏類保濕產品有時會引起毛囊阻塞或發炎（毛囊炎）�
 
 凡士林係平價、成分簡單嘅**封閉性保濕劑**，適合乾燥皮膚、嘴唇、輕微割傷擦傷、防摩擦同尿布疹，記住**趁皮膚微濕薄搽**。但**燙傷急救唔可以即刻搽**：先用流動冷水沖至少20分鐘，覆蓋保鮮紙或清潔敷料，唔好搽牙膏、豉油、牛油或藥膏。深層／感染傷口、油性暗瘡皮膚、鼻腔內都唔建議用；買唇部產品要留意礦物油成分，嬰幼兒同經常使用者避免以礦物油為主嘅潤唇膏。
 
-**資料來源**：美國皮膚病學會〈5 ways to use petroleum jelly for skin care〉（https://www.aad.org/public/everyday-care/skin-care-secrets/routine/petroleum-jelly）；英國 NHS〈Emollients〉（https://www.nhs.uk/tests-and-treatments/emollients/）、〈Burns and scalds〉（2026年3月31日覆核，https://www.nhs.uk/conditions/burns-and-scalds/）、〈What to do if your child has an accident〉（https://www.nhs.uk/baby/first-aid-and-safety/first-aid/what-to-do-if-your-child-has-an-accident/）；香港聖德肋撒醫院〈燙傷及燒傷處理〉（2026年1月修訂，https://www.sth.org.hk/download/Pamphlet/OPD_Management%20of%20Scald_Eng_Chi.pdf）；香港紅十字會〈燒傷及燙傷之處理〉（2020年，https://www.redcross.org.hk/sites/redcross/files/media/hcs_files/hf_news/HFN-202001-Final.pdf）；衞生署家庭健康服務〈若燙傷應怎樣處理呢？〉（https://www.fhs.gov.hk/tc_chi/health_info/faq/child_health/CC1_3_4_5.html）；香港大學醫療系統〈兒童燙傷知多少（二）急救護理與治療〉（2024年12月2日，https://hkuhs.med.hku.hk/zh/blogs/paediatric-scald-injury2/）；克利夫蘭醫學中心〈Slugging: Does This Skin Care Trend Work?〉（2024年4月18日，https://health.clevelandclinic.org/slugging）；美國毒物中心〈What is petroleum jelly?〉（2025年9月26日，https://www.poison.org/articles/petrolatum-products）；Nemours KidsHealth〈Nosebleeds: First Aid & Treatment〉（2025年11月，https://www.nemours.org/kidshealth/parents/articles/nosebleeds-sheet.html）；消費者委員會〈8成潤唇膏驗出有害礦物油物質 部分潛在致癌風險〉（2020年3月，https://www.consumer.org.hk/tc/article/521-lip-balm-mineral-oil/521-lip-comment）；德國聯邦風險評估研究所〈Highly refined mineral oils in cosmetics: Health risks are not to be expected according to current knowledge〉（2018年，https://www.bfr.bund.de/cm/349/highly-refined-mineral-oils-in-cosmetics-health-risks-are-not-to-be-expected-according-to-current-knowledge.pdf）；Guy's and St Thomas' NHS Foundation Trust〈Emollients and how to use them〉（https://www.guysandstthomas.nhs.uk/health-information/emollients-and-how-use-them）；Drugs.com〈Petrolatum topical Uses, Side Effects & Warnings〉（https://www.drugs.com/mtm/petrolatum-topical.html）。數字如有修訂，一律以官方最新公布為準。
+**資料來源**：美國皮膚病學會〈5 ways to use petroleum jelly for skin care〉（https://www.aad.org/public/everyday-care/skin-care-secrets/routine/petroleum-jelly）；英國 NHS〈Burns and scalds - minor burns self-care〉（Notts APC，https://www.nottsapc.nhs.uk/media/l45bwyvu/burns_scalds-minor-_self-care_apc.pdf）；英國 NHS〈Emollients〉（https://www.nhs.uk/tests-and-treatments/emollients/）、〈Burns and scalds〉（2026年3月31日覆核，https://www.nhs.uk/conditions/burns-and-scalds/）、〈What to do if your child has an accident〉（https://www.nhs.uk/baby/first-aid-and-safety/first-aid/what-to-do-if-your-child-has-an-accident/）；香港紅十字會〈燒傷及燙傷之處理〉（2020年，https://www.redcross.org.hk/sites/redcross/files/media/hcs_files/hf_news/HFN-202001-Final.pdf）；衞生署家庭健康服務〈若燙傷應怎樣處理呢？〉（https://www.fhs.gov.hk/tc_chi/health_info/faq/child_health/CC1_3_4_5.html）；香港大學醫療系統〈兒童燙傷知多少（二）急救護理與治療〉（2024年12月2日，https://hkuhs.med.hku.hk/zh/blogs/paediatric-scald-injury2/）；克利夫蘭醫學中心〈Slugging: Does This Skin Care Trend Work?〉（2024年4月18日，https://health.clevelandclinic.org/slugging）；美國毒物中心〈What is petroleum jelly?〉（2025年9月26日，https://www.poison.org/articles/petrolatum-products）；Nemours KidsHealth〈Nosebleeds: First Aid & Treatment〉（2025年11月，https://www.nemours.org/kidshealth/parents/articles/nosebleeds-sheet.html）；消費者委員會〈8成潤唇膏驗出有害礦物油物質 部分潛在致癌風險〉（2020年3月，https://www.consumer.org.hk/tc/article/521-lip-balm-mineral-oil/521-lip-comment）；德國聯邦風險評估研究所〈Highly refined mineral oils in cosmetics: Health risks are not to be expected according to current knowledge〉（2018年，https://www.bfr.bund.de/cm/349/highly-refined-mineral-oils-in-cosmetics-health-risks-are-not-to-be-expected-according-to-current-knowledge.pdf）；Guy's and St Thomas' NHS Foundation Trust〈Emollients and how to use them〉（https://www.guysandstthomas.nhs.uk/health-information/emollients-and-how-use-them）；Drugs.com〈Petrolatum topical Uses, Side Effects & Warnings〉（https://www.drugs.com/mtm/petrolatum-topical.html）。數字如有修訂，一律以官方最新公布為準。
