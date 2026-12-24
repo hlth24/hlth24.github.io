@@ -725,12 +725,12 @@ body > .site-header, body > .site-footer { flex: none; }
    文章閱讀節奏（H2 左色條／編號重點卡）。不改網址、正文、SEO meta、GA4。
    ============================================================= */
 :root {
-  --c-ink: #11241E;                /* 標題深墨綠（白底約 16:1） */
-  --c-meta: #43564C;               /* 日期／閱讀時間（白底約 7.8:1） */
-  --c-badge: rgba(24, 76, 56, .95);/* 分類浮標深森綠底（白字 ≥ 8:1） */
-  --c-badge-hover: #9A4329;
-  --c-card-shadow: 0 1px 2px rgba(17, 36, 30, .05), 0 10px 28px rgba(17, 36, 30, .07);
-  --c-card-shadow-hover: 0 2px 4px rgba(17, 36, 30, .06), 0 18px 40px rgba(17, 36, 30, .11);
+  --c-ink: #14262B;                /* 標題深海墨（薄霧底約 14.7:1） */
+  --c-meta: #4E6068;               /* 日期／閱讀時間（薄霧底約 6.2:1） */
+  --c-badge: rgba(15, 92, 110, .96);/* 分類浮標深海青底（白字 ≥ 7:1） */
+  --c-badge-hover: #0B4755;
+  --c-card-shadow: 0 1px 2px rgba(11, 46, 56, .05), 0 10px 28px rgba(11, 46, 56, .07);
+  --c-card-shadow-hover: 0 2px 4px rgba(11, 46, 56, .06), 0 18px 40px rgba(11, 46, 56, .11);
 }
 
 /* Header：保留底部髮絲線，390px 間距更鬆緊有度 */
@@ -741,7 +741,7 @@ body > .site-header, body > .site-footer { flex: none; }
   .header-cta { padding: 0 11px; }
 }
 
-/* 欄目標題：森綠短豎條視覺錨點 */
+/* 欄目標題：深海青短豎條視覺錨點（鼠尾草綠作底部小點綴） */
 .section-head { align-items: center; }
 .section-head h2 { display: inline-flex; align-items: center; gap: 10px; }
 .section-head h2::before { content: ""; flex: none; width: 4px; height: 1.05em; border-radius: 2px; background: var(--c-primary); }
@@ -772,7 +772,7 @@ body > .site-header, body > .site-footer { flex: none; }
 .card .card-excerpt, .grid .card .card-excerpt, .card--feature .card-excerpt { color: var(--c-meta); line-height: 1.7; }
 .card .meta, .grid .card .meta { color: var(--c-meta); font-size: 13px; }
 
-/* 分類浮標：高對比深森綠 + 純白字 + 輕陰影，壓在任何相片亮／暗部都清晰 */
+/* 分類浮標：高對比深海青 + 純白字 + 輕陰影，壓在任何相片亮／暗部都清晰 */
 .card .card-media .card-badge,
 .grid .card .card-media .card-badge,
 .card--feature .card-media .card-badge {
@@ -785,7 +785,7 @@ body > .site-header, body > .site-footer { flex: none; }
   padding: 7px 11px;
   border-radius: 7px;
   letter-spacing: .04em;
-  box-shadow: 0 2px 8px rgba(8, 28, 20, .30);
+  box-shadow: 0 2px 8px rgba(8, 40, 50, .30);
   border: 1px solid rgba(255, 255, 255, .16);
   -webkit-backdrop-filter: blur(2px);
   backdrop-filter: blur(2px);
@@ -817,7 +817,7 @@ body > .site-header, body > .site-footer { flex: none; }
 .byline a { color: var(--c-ink); }
 
 /* 文章頁：無字寫實封面 */
-.cover img { border-radius: 14px; border: 1px solid var(--c-line); box-shadow: 0 2px 4px rgba(17, 36, 30, .05), 0 14px 34px rgba(17, 36, 30, .10); }
+.cover img { border-radius: 14px; border: 1px solid var(--c-line); box-shadow: 0 2px 4px rgba(11, 46, 56, .05), 0 14px 34px rgba(11, 46, 56, .10); }
 .cover figcaption { color: var(--c-meta); }
 
 /* 文章頁：摺疊目錄 */
@@ -836,7 +836,7 @@ body > .site-header, body > .site-footer { flex: none; }
 .facts-list { padding: 4px 12px 12px; display: grid; gap: 8px; }
 .facts-list li { padding: 12px 14px 12px 48px; background: var(--c-surface); border: 1px solid var(--c-line); border-radius: 10px; font-size: 15px; line-height: 1.7; }
 .facts-list li:last-child { border-bottom: 1px solid var(--c-line); }
-.facts-list li::before { left: 12px; top: 12px; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 8px; background: #184C38; color: #fff; font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 12px; line-height: 1; border-bottom: 0; }
+.facts-list li::before { left: 12px; top: 12px; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 8px; background: var(--c-primary); color: #fff; font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 12px; line-height: 1; border-bottom: 0; }
 .facts strong { color: var(--c-primary); }
 
 /* 文章頁：正文節奏（H2 左色條 + 更鬆行距） */
@@ -847,3 +847,62 @@ body > .site-header, body > .site-footer { flex: none; }
 .prose p, .prose ul, .prose ol { margin-bottom: 1.05em; }
 .prose li { margin: .45em 0; }
 .faq h2, .related h2 { color: var(--c-ink); }
+
+/* =============================================================
+   Theme pass (2026-12-24): 公立專科手冊 — 薄霧紙感淺底 + 深海青 + 鼠尾草綠
+   砍掉實心深色 Hero：#F4F9F8 薄霧白底、細線分割 Editorial 排版；
+   鼠尾草 #3A8E6B 只作狀態圓點／裝飾（薄霧底 3.75:1），細字用深鼠尾草 #1F6B50（6.03:1）。
+   ============================================================= */
+:root {
+  --c-ink: #14262B;
+  --c-meta: #4E6068;
+  --c-badge: rgba(15, 92, 110, .96);
+  --c-badge-hover: #0B4755;
+}
+
+.btn--ghost { background: transparent; color: var(--c-primary); border-color: var(--c-primary-line); }
+.btn--ghost:hover { background: var(--c-primary-soft); border-color: var(--c-primary); color: var(--c-primary); }
+.btn--ghost:focus-visible { outline-color: var(--c-primary); }
+
+.hero { background: var(--c-bg); color: var(--c-text); border-bottom: 1px solid var(--c-line); }
+.hero::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(560px 240px at 100% 0%, rgba(58, 142, 107, .10), transparent 70%),
+    radial-gradient(380px 190px at 0% 100%, rgba(15, 92, 110, .06), transparent 72%);
+}
+.hero::after { content: none; }
+.hero .wrap { position: relative; z-index: 1; padding-top: 20px; padding-bottom: 20px; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.hero-main { min-width: 0; }
+.hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 11.5px; font-weight: 700; letter-spacing: .14em; color: var(--c-primary); }
+.hero-eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--c-accent); }
+.hero h1 { color: var(--c-ink); font-family: var(--font-display); font-size: 23px; line-height: 1.32; margin: 0 0 8px; font-weight: 800; max-width: 720px; }
+.hero-line { display: block; }
+.hero-line + .hero-line { color: var(--c-primary); }
+.hero-sub { margin: 0 0 12px; color: var(--c-meta); font-size: 13.5px; line-height: 1.65; max-width: 620px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.hero-actions .btn { min-height: 38px; padding: 0 15px; font-size: 14px; }
+.hero-note { margin: 0; padding-left: 12px; border-left: 2px solid var(--c-accent); font-size: 11.5px; line-height: 1.55; color: var(--c-meta); }
+@media (min-width: 640px) {
+  .hero .wrap { padding-top: 34px; padding-bottom: 30px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr) 260px; gap: 24px; align-items: end; }
+  .hero-eyebrow { font-size: 12.5px; margin-bottom: 10px; }
+  .hero h1 { font-size: 34px; margin-bottom: 10px; }
+  .hero-sub { font-size: 15px; margin-bottom: 16px; display: block; -webkit-line-clamp: unset; }
+  .hero-actions .btn { min-height: 42px; padding: 0 18px; font-size: 14.5px; }
+  .hero-note { font-size: 12px; }
+}
+@media (min-width: 1080px) {
+  .hero .wrap { padding-top: 44px; padding-bottom: 40px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; }
+  .hero h1 { font-size: 42px; }
+  .hero-sub { font-size: 16px; max-width: 640px; }
+}
+
+/* Paper headers */
+.page-hero, .article-top { background: var(--c-bg); }
+
+/* Footer newsletter sits on light paper: reset link/text colors so AA holds */
+.footer-nl { color: var(--c-text); }
+.footer-nl a { color: var(--c-primary); }
+.footer-nl a:hover { color: var(--c-primary-2); }

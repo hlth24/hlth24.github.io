@@ -149,24 +149,26 @@ export const adsEnabled = () => /^ca-pub-\d{10,20}$/.test(ADSENSE.publisherId.tr
 //  改 THEME 一個字就換晒全站顏色。所有顏色會變成 CSS 變數（--c-primary、--c-accent…），
 //  衍生色（淺色底、文字用嘅深色 accent、accent 按鈕上嘅字色）由 src/lib/theme.mjs
 //  按 WCAG AA（4.5:1）自動計算，唔使手動調。
-//  HLTH24 主題：森綠 + 暖陶，與同系列其他站嘅配色明確區分。
-//    primary #246A4F = 頁頭頂線、hero、H1/H2、表格標題列、logo（配白字）
-//    accent  #C96A4B = 暖陶，只作細小非文字裝飾（圖示、底線、進度、分隔）
-//    cta     #9A4329 = 全站唯一實色白字按鈕（深陶），hover #7E3620、active #642A18
+//  HLTH24 主題（2026-12-24 全站改版，用戶拍板「都改」）：公立專科手冊風 — 薄霧紙底 + 深海青 + 鼠尾草綠。
+//    primary #0F5C6E = 深海青（白字 7.56:1、薄霧底 7.11:1）；頁頭頂線、H1/H2、連結、表格標題列
+//    accent  #3A8E6B = 鼠尾草綠，只作狀態圓點／裝飾（薄霧底 3.75:1，唔可以放細字或白字）
+//    accentInk #1F6B50 = 細字用深鼠尾草（白底 6.41:1、薄霧底 6.03:1）
+//    bg #F4F9F8 = 薄霧白；text #14262B = 深海墨（14.72:1）
+//    cta #0F5C6E = 全站唯一實色白字按鈕（深海青），hover #0B4755、active #083743
 // =============================================================
 export const THEMES = {
-  'hlth24-forest-terracotta': {
-    label: '森綠・暖陶',
-    primary: '#246A4F', accent: '#C96A4B', bg: '#FFFFFF', alt: '#F4F8F6',
-    text: '#1B2A24', muted: '#55665E',
-    accentInk: '#9A4329', success: '#2E9E7B', successInk: '#246A4F',
-    cta: '#9A4329', ctaHover: '#7E3620', ctaActive: '#642A18',
-    dealBg: '#EEF6F2', dealFg: '#246A4F', dealBorder: '#BFE0D3',
-    tagBg: '#FBECE6', tagFg: '#8A3C24',
+  'hlth24-seaside-clinic': {
+    label: '公立專科・深海青',
+    primary: '#0F5C6E', accent: '#3A8E6B', bg: '#F4F9F8', alt: '#E8F2F1',
+    text: '#14262B', muted: '#4E6068',
+    accentInk: '#1F6B50', success: '#2E8A6E', successInk: '#1F6B50',
+    cta: '#0F5C6E', ctaHover: '#0B4755', ctaActive: '#083743',
+    dealBg: '#E7F2F1', dealFg: '#0F5C6E', dealBorder: '#BFD9DD',
+    tagBg: '#E5F1EA', tagFg: '#1F6B50',
   },
 };
 // 現用主題。build 時可用環境變數 HLTH24_THEME 臨時覆蓋（只供預覽）。
-export const THEME = 'hlth24-forest-terracotta';
+export const THEME = 'hlth24-seaside-clinic';
 
 // =============================================================
 //  電郵訂閱（Newsletter）

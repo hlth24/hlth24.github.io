@@ -67,7 +67,7 @@ scripts/check-content.mjs  文章質素檢查
 - 唔好自己作一個 publisher ID。
 
 ## 配色主題（THEME）
-- 現用 `THEME = 'hlth24-forest-terracotta'`：森綠 `#246A4F` + 暖陶 `#C96A4B`，CTA 用深陶 `#9A4329`。
+- 現用 `THEME = 'hlth24-seaside-clinic'`（2026-12-24 全站改版：公立專科手冊風 — 薄霧白 `#F4F9F8` + 深海青 `#0F5C6E` + 鼠尾草綠 `#3A8E6B`（只作狀態圓點／裝飾；細字用深鼠尾草 `#1F6B50`），CTA 用深海青；首頁 Hero 改為薄霧紙感淺底 + 細線 Editorial 排版，V3 Logo 已同步換成深海青 + 鼠尾草）。
 - 改 `site.config.mjs` 嘅 `THEMES` 或者 `THEME` 就換晒全站顏色；`src/lib/theme.mjs` 會自動調深到 WCAG AA（4.5:1）。用 `node -e "import('./src/lib/theme.mjs').then(m=>console.table(m.themeReport()))"` 核對全部 token ≥4.5。
 - 預覽可以 `HLTH24_THEME=<key> npm run build`。
 - 字體：系統字（PingFang HK／Noto Sans HK…）；標題用裝置本地宋體／Noto Serif，零下載。
@@ -95,7 +95,7 @@ scripts/check-content.mjs  文章質素檢查
 ## 統計與驗證
 - GSC：`public/googleb403ab28aa8c2b3e.html`＋`BaseLayout.astro` meta。
 - Bing：`public/BingSiteAuth.xml`＋`BaseLayout.astro` meta。
-- GA4：`site.config.mjs → ANALYTICS.ga4Id`（現留空）。
+- GA4：`site.config.mjs → ANALYTICS.ga4Id`（現用 `G-NZY7QDVHKR`）。
 
 ## 部署
 - push `main` → `.github/workflows/deploy.yml`。Pages source 必須係「GitHub Actions」。
