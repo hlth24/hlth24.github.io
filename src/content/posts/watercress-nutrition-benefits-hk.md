@@ -6,7 +6,7 @@ updated: 2026-12-24
 category: nutrition
 tags: ["西洋菜", "水田芥", "營養價值", "西洋菜湯", "食物安全", "維他命K"]
 cover: "/images/covers/watercress-nutrition-benefits-hk.webp"
-coverAlt: "西洋菜營養指南封面：一碗西洋菜湯同西洋菜葉插圖，森綠配暖陶色"
+coverAlt: "西洋菜營養指南封面：白色瓷碗裝住熱騰騰嘅西洋菜豬骨湯同新鮮西洋菜寫實相片"
 author: editor
 takeaways:
   - "每100克生西洋菜只有 **11千卡**，含 **維他命K 250微克、維他命C 43毫克、鈣120毫克、鉀330毫克**；約34克西洋菜已可滿足一般成人每日維他命K需要。"

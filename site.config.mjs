@@ -33,8 +33,8 @@ export const SITE = {
 export const BRAND = {
   logo: {
     alt: 'HLTH24 香港健康・飲食營養・生活實用指南',
-    desktop: { webp: '/brand/logo-header.webp', png: '/brand/logo-header.png', width: 240, height: 44 },  // ≥640px
-    mobile: { webp: '/brand/logo-header-m.webp', png: '/brand/logo-header-m.png', width: 180, height: 32 }, // <640px（無口號版）
+    desktop: { webp: '/brand/logo-header.webp', png: '/brand/logo-header.png', width: 171, height: 44 },  // ≥640px
+    mobile: { webp: '/brand/logo-header-m.webp', png: '/brand/logo-header-m.png', width: 125, height: 32 }, // <640px（無口號版）
   },
   // 所有品牌檔案放 public/brand/（/favicon.ico 例外：瀏覽器會直接搵根目錄）
   icon: '/brand/icon-512.png',            // JSON-LD publisher / Organization logo、manifest 512

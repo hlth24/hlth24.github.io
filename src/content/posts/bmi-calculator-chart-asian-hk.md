@@ -6,7 +6,7 @@ updated: 2026-12-24
 category: metrics
 tags: ["BMI", "體重指標", "亞洲人BMI", "中央肥胖", "腰圍", "香港肥胖"]
 cover: "/images/covers/bmi-calculator-chart-asian-hk.webp"
-coverAlt: "BMI標準2026指南封面：體重計量錶及身高尺插圖，森綠配暖陶色"
+coverAlt: "BMI標準2026指南封面：晨光木地板上嘅白色電子體重磅同軟尺寫實相片"
 author: editor
 takeaways:
   - "香港華裔成人 BMI 標準：**<18.5 過輕、18.5–<23.0 適中、23.0–<25.0 超重、≥25.0 肥胖**，較世衞國際標準（≥25超重、≥30肥胖）低。"

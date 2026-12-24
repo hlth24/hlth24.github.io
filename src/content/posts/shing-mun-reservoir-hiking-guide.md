@@ -6,7 +6,7 @@ updated: 2026-12-24
 category: fitness
 tags: ["城門水塘", "城門畔塘徑", "菠蘿壩", "香港行山", "親子行山", "荃灣"]
 cover: "/images/covers/shing-mun-reservoir-hiking-guide.webp"
-coverAlt: "城門水塘行山路線封面：山巒、水塘、白千層樹同太陽插圖，森綠配暖陶色"
+coverAlt: "城門水塘行山路線封面：白千層樹林、翠綠水塘同晨霧山景寫實相片"
 author: editor
 takeaways:
   - "城門畔塘徑全長 **7.5公里**，漁護署「郊野樂行」列明需時約 **3.5小時**、綜合難度 **3星「費力」**；輕鬆短線可揀菠蘿壩自然教育徑（**0.8公里**，約45分鐘至1小時）。"

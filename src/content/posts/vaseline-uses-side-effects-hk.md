@@ -6,7 +6,7 @@ updated: 2026-12-24
 category: care
 tags: ["凡士林", "石油脂", "燙傷急救", "保濕", "潤唇膏", "皮膚護理"]
 cover: "/images/covers/vaseline-uses-side-effects-hk.webp"
-coverAlt: "凡士林用途與禁忌指南封面：凡士林罐同閃亮十字插圖，森綠配暖陶色"
+coverAlt: "凡士林用途與禁忌指南封面：米色亞麻布上嘅無品牌透明玻璃罐凡士林膏寫實相片"
 author: editor
 takeaways:
   - "凡士林（petrolatum／石油脂）係 **封閉性保濕劑**，唔會直接補水，而係喺皮膚表面形成保護膜鎖住水份；皮膚科醫生建議喺 **皮膚微濕時**薄搽。"

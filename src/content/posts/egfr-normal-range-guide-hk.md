@@ -6,7 +6,7 @@ updated: 2026-12-24
 category: metrics
 tags: ["eGFR", "腎功能", "肌酸酐", "慢性腎病", "CKD分期", "胱抑素C"]
 cover: "/images/covers/egfr-normal-range-guide-hk.webp"
-coverAlt: "eGFR腎功能指數指南封面：腎臟、水滴及化驗試管插圖，森綠配暖陶色"
+coverAlt: "eGFR腎功能指數指南封面：柔和日光下嘅水杯、聽診器同米色筆記簿寫實相片"
 author: editor
 takeaways:
   - "eGFR以 **mL/min/1.73m²** 表示；正常或偏高為 **≥90**，60至89屬輕度下降，**低於60** 持續超過3個月才可能達到慢性腎病（CKD）門檻。"
