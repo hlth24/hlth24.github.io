@@ -1,34 +1,28 @@
 ---
-// 通用內容首頁：所有文案、區塊、精選工具都由 site.config.mjs → HOME 控制（見 AGENTS.md「換品牌／換主題」）。
+// HLTH24 首頁 — 臨床健康百科骨架（2026-12-26 去模板化）：徹底無 Hero 橫幅；首屏白底「常用健康指標速查」橫向卡片 → 極簡分割線百科目錄列表
+import '../styles/home.css';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PostCard from '../components/PostCard.astro';
-import CategoryIcon from '../components/CategoryIcon.astro';
 import Newsletter from '../components/Newsletter.astro';
 import { SITE, BRAND, HOME, CATEGORIES, newsletterForm } from '../../site.config.mjs';
-import { getPosts, postUrl, categoryUrl, absUrl } from '../lib/posts';
+import { getPosts, postUrl, categoryUrl, categoryName, readingMinutes, isoDate, absUrl } from '../lib/posts';
+
 const posts = await getPosts();
 const nl = !!newsletterForm();
-const shown = new Set();
-const take = (list, n) => { const out = list.filter((p) => !shown.has(p.id)).slice(0, n); out.forEach((p) => shown.add(p.id)); return out; };
-
-// 最新：頭條 + 2
-const [featured, ...side] = take(posts, 3);
-// 精選工具／指南
 const bySlug = Object.fromEntries(posts.map((p) => [p.id, p]));
-const highlights = (HOME.highlights ?? []).filter((t) => bySlug[t.slug]);
-// 分類區塊
-const blockMin = HOME.categoryBlockMin ?? 3;
-const blocks = [];
-for (const k of (HOME.categoryBlocks?.length ? HOME.categoryBlocks : Object.keys(CATEGORIES))) {
-  if (blocks.length >= (HOME.categoryBlockMax ?? 3) || !CATEGORIES[k]) continue;
-  const pool = posts.filter((p) => p.data.category === k && !shown.has(p.id));
-  if (pool.length < blockMin) continue; // 未出現過嘅文章唔夠就唔出（避免得一兩張卡嘅空區塊）
-  blocks.push({ key: k, cat: CATEGORIES[k], items: take(pool, 3) });
-}
-// 更多：未出現過嘅最新文章
-const more = take(posts, HOME.moreCount ?? 6);
-const counts = Object.fromEntries(Object.keys(CATEGORIES).map((k) => [k, posts.filter((p) => p.data.category === k).length]));
 const h = HOME.hero;
+// 常用健康指標速查（橫向卡片）
+const metrics = [
+  { label: '血壓標準', figure: '140/90', note: '診所高血壓界線', slug: 'blood-pressure-chart-hong-kong-2026' },
+  { label: 'BMI', figure: '23', note: '亞洲人超重線', slug: 'bmi-calculator-chart-asian-hk' },
+  { label: '流感', figure: '9.18%', note: '病毒陽性比率', slug: 'influenza-a-guide-hk-2026' },
+  { label: '膝關節炎', figure: '9 式', note: '衞生署家居運動', slug: 'knee-osteoarthritis-exercise-care-hk' },
+].map((m) => ({ ...m, post: bySlug[m.slug], href: postUrl(bySlug[m.slug] ?? posts[0]) }));
+// 百科目錄：按分類列出全部文章
+const cats = Object.entries(CATEGORIES).map(([k, c]) => ({
+  key: k, name: c.name, desc: c.description,
+  items: posts.filter((p) => p.data.category === k),
+}));
+const ymd = (d: Date) => `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`;
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/', inLanguage: SITE.locale, description: SITE.description,
     potentialAction: { '@type': 'SearchAction', target: `${SITE.url}/search/?q={search_term_string}`, 'query-input': 'required name=search_term_string' } },
@@ -36,83 +30,62 @@ const jsonLd = [
 ];
 ---
 <BaseLayout title={`${SITE.name}｜${SITE.tagline}`} rawTitle jsonLd={jsonLd} footerNewsletter={!nl}>
-  <section class="hero" aria-labelledby="hero-h">
-    <div class="wrap hero-grid">
-      <div class="hero-main">
-        {h.eyebrow && <p class="hero-eyebrow">{h.eyebrow}</p>}
-        <h1 id="hero-h">{h.title.map((line) => <span class="hero-line">{line}</span>)}</h1>
-        {h.sub && <p class="hero-sub">{h.sub}</p>}
-        <div class="hero-actions">
-          {h.primary && <a class="btn btn--cta" href={h.primary.href}>{h.primary.label}</a>}
-          {h.secondary && <a class="btn btn--ghost" href={h.secondary.href}>{h.secondary.label}</a>}
-        </div>
-      </div>
-      {h.note && <p class="hero-note">{h.note}</p>}
-    </div>
-  </section>
-
-  {featured && (
-    <section class="section" aria-labelledby="latest-h">
-      <div class="wrap">
-        <div class="section-head"><h2 id="latest-h">{HOME.latestTitle}</h2><a class="more" href="/archive/">全部文章</a></div>
-        <div class="grid grid--latest">
-          <PostCard post={featured} feature eager />
-          {side.map((p) => <PostCard post={p} />)}
-        </div>
-      </div>
-    </section>
-  )}
-
-  {highlights.length > 0 && (
-    <section class="section" aria-labelledby="tools-h">
-      <div class="wrap">
-        <div class="section-head"><h2 id="tools-h">{HOME.highlightsTitle}</h2></div>
-        <div class="tools">
-          {highlights.map((t) => (
-            <a class="tool" href={postUrl(bySlug[t.slug])}>
-              <span class="tool-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={t.icon} /></span>
-              <span class="tool-text"><span class="tool-title">{t.title}</span><span class="tool-desc">{t.desc}</span></span>
-              <span class="tool-go" aria-hidden="true">→</span>
-            </a>
-          ))}
-        </div>
-      </div>
-    </section>
-  )}
-
-  {blocks.map((b) => (
-    <section class="section" aria-labelledby={`cat-${b.key}-h`}>
-      <div class="wrap">
-        <div class="section-head"><h2 id={`cat-${b.key}-h`}>{b.cat.name}</h2><a class="more" href={categoryUrl(b.key)}>更多{b.cat.name}</a></div>
-        <div class="grid">{b.items.map((p) => <PostCard post={p} />)}</div>
-      </div>
-    </section>
-  ))}
-
-  {more.length > 0 && (
-    <section class="section" aria-labelledby="more-h">
-      <div class="wrap">
-        <div class="section-head"><h2 id="more-h">{HOME.moreTitle}</h2><a class="more" href="/archive/">文章彙整</a></div>
-        <div class="grid">{more.map((p) => <PostCard post={p} />)}</div>
-      </div>
-    </section>
-  )}
-
-  <section class="section" aria-labelledby="scope-h">
+  <section class="ht-top" aria-labelledby="hero-h">
     <div class="wrap">
-      <div class="section-head"><h2 id="scope-h">{HOME.browseTitle}</h2></div>
-      <ul class="chips">
-        {Object.entries(CATEGORIES).map(([k, c]) => (
-          <li><a class="chip" href={categoryUrl(k)}><CategoryIcon cat={k} size={18} /><span>{c.name}</span><span class="chip-count">{counts[k] > 0 ? counts[k] : '整理中'}</span></a></li>
+      <p class="ht-brand">臨床健康百科 · 指標速查</p>
+      <h1 id="hero-h" class="ht-h1">{h.title.join('')}</h1>
+      <p class="ht-sub">{h.sub.split('——')[0]}</p>
+
+      <div class="ht-metrics-head"><h2 id="ht-metrics-h">常用健康指標速查</h2><a href="/category/metrics/">全部指標 →</a></div>
+      <ul class="ht-cards" aria-labelledby="ht-metrics-h">
+        {metrics.filter((m) => m.post).map((m) => (
+          <li>
+            <a class="ht-card" href={m.href}>
+              <span class="ht-card-label">{m.label}</span>
+              <span class="ht-card-fig num">{m.figure}</span>
+              <span class="ht-card-note">{m.note}</span>
+              <span class="ht-card-go" aria-hidden="true">查看 →</span>
+            </a>
+          </li>
         ))}
-        <li><a class="chip" href="/archive/"><svg class="cat-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg><span>全部文章</span><span class="chip-count">{posts.length}</span></a></li>
       </ul>
     </div>
   </section>
 
+  <section class="ht-dir" aria-labelledby="ht-dir-h">
+    <div class="wrap">
+      <div class="ht-dir-head"><h2 id="ht-dir-h">健康百科目錄</h2><span>全站 {posts.length} 篇 · 按分類</span></div>
+      {cats.map((c) => (
+        <div class="ht-block">
+          <div class="ht-block-head">
+            <h3>{c.name}</h3>
+            <span class="ht-block-n">{c.items.length} 篇</span>
+            <a href={categoryUrl(c.key)}>更多{c.name} →</a>
+          </div>
+          <ol class="ht-entries">
+            {c.items.map((p, i) => (
+              <li class="ht-entry">
+                <span class="ht-entry-no" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                <div class="ht-entry-main">
+                  <span class="ht-entry-title"><a href={postUrl(p)}>{p.data.title}</a></span>
+                  <span class="ht-entry-desc">{p.data.description}</span>
+                </div>
+                <time class="ht-entry-date" datetime={isoDate(p.data.date)}>{ymd(p.data.date)}</time>
+              </li>
+            ))}
+          </ol>
+        </div>
+      ))}
+    </div>
+  </section>
+
   {nl && (
-    <section class="section" aria-label="電郵訂閱">
+    <section class="ht-sec ht-nl" aria-label="電郵訂閱">
       <div class="wrap"><Newsletter variant="band" id="nl-home" /></div>
     </section>
   )}
+
+  <section class="ht-sec ht-about">
+    <div class="wrap"><p class="ht-note">{h.note}</p></div>
+  </section>
 </BaseLayout>

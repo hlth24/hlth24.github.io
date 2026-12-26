@@ -1,0 +1,84 @@
+/* =============================================================
+   HLTH24 首頁 v2（2026-12-26）— 臨床健康百科骨架
+   徹底無 Hero 橫幅：白底「常用健康指標速查」橫向卡片 → 極簡分割線百科目錄列表
+   藍綠色細線、專業感、無陰影。只喺首頁用（ht- 前綴）。
+   ============================================================= */
+.ht-top { background: var(--c-surface); padding: 14px 0 6px; }
+.ht-brand { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: .14em; color: var(--c-primary); text-transform: uppercase; }
+.ht-brand::before { content: ""; display: inline-block; width: 14px; height: 2px; background: var(--c-accent); vertical-align: middle; margin-right: 8px; }
+.ht-h1 { margin: 0 0 6px; font-family: var(--font-display); font-size: 20px; line-height: 1.4; font-weight: 700; color: var(--c-ink, var(--c-text)); text-wrap: balance; }
+.ht-sub { margin: 0; font-size: 12px; line-height: 1.65; color: var(--c-muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+.ht-metrics-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 14px 0 8px; padding-top: 12px; border-top: 1px solid var(--c-primary-line); }
+.ht-metrics-head h2 { margin: 0; font-size: 14.5px; font-weight: 700; color: var(--c-primary); letter-spacing: .02em; }
+.ht-metrics-head h2::before { content: "＋"; color: var(--c-accent-ink); margin-right: 4px; font-weight: 700; }
+.ht-metrics-head a { font-size: 12px; font-weight: 600; color: var(--c-primary); text-decoration: none; white-space: nowrap; }
+.ht-metrics-head a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.ht-cards { list-style: none; margin: 0; padding: 0 0 4px; display: flex; gap: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; scrollbar-width: none; }
+.ht-cards::-webkit-scrollbar { display: none; }
+.ht-cards > li { flex: 0 0 132px; scroll-snap-align: start; }
+.ht-card { display: flex; flex-direction: column; gap: 1px; min-height: 104px; padding: 10px 11px 9px; background: var(--c-surface); border: 1px solid var(--c-primary-line); border-top: 2px solid var(--c-primary); border-radius: 2px; text-decoration: none; color: var(--c-text); transition: border-color .15s, background-color .15s; }
+.ht-card:hover { border-color: var(--c-primary); background: var(--c-alt); color: var(--c-text); }
+.ht-card-label { font-size: 12.5px; font-weight: 700; color: var(--c-primary); line-height: 1.35; }
+.ht-card-fig { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; line-height: 1.2; color: var(--c-ink, var(--c-text)); letter-spacing: -.01em; white-space: nowrap; }
+.ht-card-note { font-size: 11px; line-height: 1.4; color: var(--c-muted); }
+.ht-card-go { margin-top: auto; padding-top: 6px; font-size: 11.5px; font-weight: 700; color: var(--c-accent-ink); }
+
+.ht-dir { background: var(--c-bg); padding: 14px 0 20px; border-top: 1px solid var(--c-primary); }
+.ht-dir-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding-bottom: 8px; border-bottom: 2px solid var(--c-primary); }
+.ht-dir-head h2 { margin: 0; font-family: var(--font-display); font-size: 18px; font-weight: 800; color: var(--c-primary); }
+.ht-dir-head span { font-size: 11.5px; color: var(--c-muted); font-variant-numeric: tabular-nums; }
+.ht-block { margin-top: 16px; }
+.ht-block-head { display: flex; align-items: baseline; gap: 8px; padding-bottom: 5px; border-bottom: 1px solid var(--c-primary-line); }
+.ht-block-head h3 { margin: 0; font-size: 15px; font-weight: 800; color: var(--c-primary); letter-spacing: .02em; }
+.ht-block-n { font-size: 11px; color: var(--c-muted); font-variant-numeric: tabular-nums; }
+.ht-block-head a { margin-left: auto; font-size: 11.5px; font-weight: 600; color: var(--c-primary); text-decoration: none; white-space: nowrap; }
+.ht-block-head a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.ht-entries { list-style: none; margin: 0; padding: 0; }
+.ht-entry { display: flex; align-items: baseline; gap: 8px; padding: 9px 0; border-bottom: 1px solid var(--c-primary-line); }
+.ht-entry:last-child { border-bottom: 0; }
+.ht-entry-no { flex: 0 0 20px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; font-weight: 700; color: var(--c-accent-ink); font-variant-numeric: tabular-nums; }
+.ht-entry-main { min-width: 0; flex: 1 1 auto; display: flex; flex-direction: column; gap: 2px; }
+.ht-entry-title { font-size: 14.5px; line-height: 1.45; font-weight: 700; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ht-entry-title a { color: var(--c-text); text-decoration: none; }
+.ht-entry-title a:hover { color: var(--c-primary); text-decoration: underline; text-decoration-color: var(--c-accent); text-underline-offset: 3px; }
+.ht-entry-desc { display: none; font-size: 12.5px; line-height: 1.55; color: var(--c-muted); }
+.ht-entry-date { flex: 0 0 auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; color: var(--c-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.ht-sec { padding: 20px 0 24px; }
+.ht-nl { padding-top: 8px; }
+.ht-about { border-top: 1px solid var(--c-primary-line); padding: 14px 0 24px; }
+.ht-note { margin: 0; font-size: 12px; line-height: 1.7; color: var(--c-muted); }
+
+@media (min-width: 640px) {
+  .ht-top { padding: 24px 0 8px; }
+  .ht-brand { font-size: 12px; }
+  .ht-h1 { font-size: 30px; }
+  .ht-sub { font-size: 14.5px; -webkit-line-clamp: 1; max-width: 60em; }
+  .ht-metrics-head { margin: 20px 0 10px; padding-top: 16px; }
+  .ht-metrics-head h2 { font-size: 17px; }
+  .ht-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; overflow: visible; padding-bottom: 0; }
+  .ht-cards > li { flex: none; }
+  .ht-card { min-height: 124px; padding: 14px 14px 12px; }
+  .ht-card-label { font-size: 13.5px; }
+  .ht-card-fig { font-size: 28px; }
+  .ht-card-note { font-size: 12px; }
+  .ht-dir { padding: 20px 0 28px; }
+  .ht-dir-head h2 { font-size: 22px; }
+  .ht-block { margin-top: 22px; }
+  .ht-block-head h3 { font-size: 18px; }
+  .ht-entry { padding: 11px 0; gap: 12px; }
+  .ht-entry-title { font-size: 16.5px; -webkit-line-clamp: 1; }
+  .ht-entry-desc { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .ht-entry-date { font-size: 12px; }
+  .ht-entry-no { flex-basis: 26px; font-size: 12px; }
+}
+@media (min-width: 1080px) {
+  .ht-top .wrap, .ht-dir .wrap, .ht-sec .wrap { max-width: 1000px; }
+  .ht-h1 { font-size: 34px; }
+  .ht-entry-title { font-size: 17.5px; }
+  .ht-card { min-height: 136px; }
+  .ht-card-fig { font-size: 32px; }
+}
