@@ -6,7 +6,7 @@ updated: 2026-12-25
 category: "conditions"
 tags: ["大腸癌", "篩查", "大便隱血測試", "大腸鏡", "衞生署"]
 cover: "/images/covers/colorectal-cancer-screening-programme-2026.webp"
-coverAlt: "淺色桌面上放着一套無字的採便管與化驗瓶、預約便條和小冊子，旁邊有一杯清水。"
+coverAlt: "淺色桌面上放着一套採便管與化驗瓶、預約便條和小冊子，旁邊有一杯清水。"
 author: editor
 takeaways:
   - "2026 年合資格出生年份為 1950 至 1976 年；須 50 至 75 歲、沒有大腸癌症狀、持香港身分證或豁免登記證明書，並已加入醫健通。"

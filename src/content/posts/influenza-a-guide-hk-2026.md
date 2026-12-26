@@ -6,7 +6,7 @@ updated: 2026-12-24
 category: conditions
 tags: ["甲型流感", "流感季節", "特敏福", "奧司他韋", "流感疫苗", "衞生防護中心"]
 cover: "/images/covers/influenza-a-guide-hk-2026.webp"
-coverAlt: "甲型流感2026指南封面：暖光睡房床頭櫃上嘅檸檬暖水杯、紙巾同電子體溫計寫實相片"
+coverAlt: "暖光睡房的床頭櫃上放着檸檬暖水杯、紙巾與電子體溫計。"
 author: editor
 takeaways:
   - "甲型流感潛伏期一般 **1至4天**；健康成人通常數天至兩周內康復，但咳嗽同疲倦可持續兩周以上。"

@@ -42,7 +42,7 @@ export const BRAND = {
   favicon32: '/brand/favicon-32.png',
   appleTouchIcon: '/brand/apple-touch-icon.png', // 180×180，實色底
   footerIcon: '/brand/icon-72.png', // 頁尾細 icon（36px 顯示）
-  footerBlurb: '獨立編輯嘅香港健康與生活資訊網站。每篇文章返查衞生署、醫管局、食物安全中心、漁護署及國際權威機構公開資料，並列明最後核對日期；內容只供一般參考，不構成醫療建議。',
+  footerBlurb: 'HLTH24 整理香港常見疾病、飲食營養、身體指標、運動行山同日常護理資訊。每篇返查衞生署、醫管局、食物安全中心、漁護署同國際權威機構，列明最後核對日期；內容只供一般參考，不構成醫療建議。',
 };
 
 // 頁尾連結（分類一欄自動由 CATEGORIES 生成）
@@ -57,33 +57,33 @@ export const FOOTER = {
 // =============================================================
 export const HOME = {
   hero: {
-    eyebrow: '獨立編輯・香港健康與生活資訊',
-    title: ['健康嘅事，', '查清楚先安心。'], // 每個元素一行（桌面換行）
-    sub: '甲型流感、BMI、eGFR 腎功能、城門水塘行山、西洋菜營養、凡士林用法——每篇指南都返查官方及國際權威來源，用香港人睇得明嘅方式講清楚。',
-    note: '本站為獨立健康資訊網站，並非醫療機構或註冊醫護人員；內容只供一般參考，不構成醫療診斷、治療或用藥建議。如有不適，請諮詢醫生。',
+    eyebrow: '香港健康指南・指標、疾病、營養、運動',
+    title: ['血壓、BMI、流感、關節痛，', '數字同症狀自己睇得明。'], // 每個元素一行（桌面換行）
+    sub: '甲型流感、BMI、eGFR 腎功能、退化性膝關節炎、長者防跌、城門水塘行山、西洋菜營養——每篇對照衞生署、醫管局同國際權威來源，寫成香港人睇得明嘅健康重點。',
+    note: 'HLTH24 唔係醫院、診所或註冊醫護機構；內容只供一般參考，唔構成診斷、治療或用藥建議。如有不適，請諮詢醫生。',
     primary: { label: '瀏覽全部指南', href: '/archive/' },
     secondary: { label: '關於 HLTH24', href: '/about/' },
   },
   latestTitle: '最新健康指南',
-  moreTitle: '更多健康及生活指南',
+  moreTitle: '更多疾病・營養・身體指標文章',
   moreCount: 6,
   // 精選指南（留空陣列 = 唔顯示呢個區塊）。slug = 文章檔名；icon = 24×24 SVG path（stroke 線條）。
-  highlightsTitle: '首發重點指南',
+  highlightsTitle: '最常查嘅健康題目',
   highlights: [],
   // 分類區塊：按 CATEGORIES 次序，喺「最新」以外仲有 ≥ categoryBlockMin 篇嘅分類先出（每個 3 篇）；[] = 自動，填 key 陣列 = 指定。
   categoryBlocks: [],
   categoryBlockMin: 3,
   categoryBlockMax: 3, // 最多幾多個分類區塊
-  browseTitle: '按範疇瀏覽',
+  browseTitle: '按健康題目瀏覽',
 };
 
 // 作者（誠實編輯身份；可自由修改；slug 會成為 /author/<slug>/ 網址）
 export const AUTHORS = {
   'editor': {
-    name: 'HLTH24 編輯部',
-    slug: 'editor',
-    title: 'HLTH24 編輯部',
-    bio: 'HLTH24 編輯部，專寫香港常見疾病、飲食營養、身體指標、運動行山同日常護理題目。內容整理自衞生署衞生防護中心、醫院管理局、食物安全中心、漁農自然護理署及世衞、NHS 等公開資料，每篇文章都會標明資料核對日期；遇到未公布或者會變動嘅數字，會清楚寫明「以官方最新公布為準」。編輯部並非醫生、註冊營養師、藥劑師或註冊中醫師，文章只供一般參考，不能代替專業診斷或治療。',
+    name: '小曼',
+    slug: 'siu-man',
+    title: 'HLTH24 健康主筆',
+    bio: '小曼專寫香港常見疾病、飲食營養、身體指標、運動行山同日常護理題目，整理衞生署衞生防護中心、醫院管理局、食物安全中心、漁農自然護理署同世衞、NHS 等公開資料，並標明核對日期；會變動嘅數字會寫明「以官方最新公布為準」。小曼唔係醫生、營養師、藥劑師或註冊中醫師，文章只供一般參考，不能代替專業診斷或治療。',
   },
 };
 export const DEFAULT_AUTHOR = 'editor';
@@ -185,7 +185,7 @@ export const NEWSLETTER = {
   buttondown: { username: '' },
   mailerlite: { action: '' },
   formspree: { formId: '' },
-  heading: '每星期一封，香港健康及生活實用提醒',
+  heading: '每周一封，香港健康實用提醒',
   blurb: '流感季節、營養新知同日常護理貼士有新更新，第一時間話你知。免費訂閱，隨時一撳取消。',
 };
 
