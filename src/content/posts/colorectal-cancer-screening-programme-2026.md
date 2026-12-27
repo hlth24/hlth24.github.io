@@ -168,7 +168,7 @@ faq:
 
 - 大腸癌篩查計劃專題網站：https://www.colonscreen.gov.hk/tc/public/index.html
 - 計劃熱線：**3565 6288**（辦公時間）
-- 醫健通申請及諮詢：**3467 6300**（www.ehealth.gov.hk）
+- 醫健通申請及諮詢：**3467 6300**（[www.ehealth.gov.hk](https://www.ehealth.gov.hk/)）
 - 尋找基層醫療醫生：https://www.colonscreen.gov.hk/tc/public/programme/finding_a_pcd.php
 
 ## 一句講晒
